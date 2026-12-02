@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
 <title id="title">oliver3629's contribution skyline</title>
-<desc id="description">156 contributions across 62 active days from 2025-11-30 to 2026-11-30. Each block is one day; height and color represent contribution count. Peak: 9 contributions in one day.</desc>
+<desc id="description">157 contributions across 63 active days from 2025-11-30 to 2026-12-02. Each block is one day; height and color represent contribution count. Peak: 9 contributions in one day.</desc>
 <defs>
 <linearGradient id="background" x1="0" y1="0" x2="0.6" y2="1"><stop stop-color="#150a30"/><stop offset="1" stop-color="#050310"/></linearGradient>
 <radialGradient id="halo"><stop stop-color="#7c3aed" stop-opacity="0.25"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
@@ -9,7 +9,7 @@
 <ellipse cx="815" cy="267" rx="345" ry="140" fill="url(#halo)"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="60" y="71" font-size="27" font-weight="700" fill="#ede9fe">Contribution skyline</text>
-<text x="60" y="99" font-size="12" letter-spacing="1.1" fill="#a89ce0">NOV 2025 — NOV 2026</text>
+<text x="60" y="99" font-size="12" letter-spacing="1.1" fill="#a89ce0">NOV 2025 — DEC 2026</text>
 <line x1="60" y1="127" x2="300" y2="127" stroke="#3d2f7a"/>
 <text x="60" y="166" font-size="11" letter-spacing="1.6" fill="#a89ce0">CONTRIBUTIONS PER DAY</text>
 <rect x="60" y="184" width="27" height="12" rx="1" fill="#211a36"/><rect x="90" y="184" width="27" height="12" rx="1" fill="#55428f"/><rect x="120" y="184" width="27" height="12" rx="1" fill="#7355c8"/><rect x="150" y="184" width="27" height="12" rx="1" fill="#9a78ff"/><rect x="180" y="184" width="27" height="12" rx="1" fill="#c2a8ff"/>
@@ -19,9 +19,9 @@
 <text x="60" y="280" font-size="10" letter-spacing="1.4" fill="#a89ce0">TOTAL</text>
 <text x="145" y="280" font-size="10" letter-spacing="1.4" fill="#a89ce0">PEAK / DAY</text>
 <text x="247" y="280" font-size="10" letter-spacing="1.4" fill="#a89ce0">ACTIVE DAYS</text>
-<text x="60" y="315" font-size="25" font-weight="700" fill="#ede9fe">156</text>
+<text x="60" y="315" font-size="25" font-weight="700" fill="#ede9fe">157</text>
 <text x="145" y="315" font-size="25" font-weight="700" fill="#ede9fe">9</text>
-<text x="247" y="315" font-size="25" font-weight="700" fill="#ede9fe">62</text>
+<text x="247" y="315" font-size="25" font-weight="700" fill="#ede9fe">63</text>
 <text x="60" y="372" font-size="11" fill="#8b7fd4">@oliver3629 · updated daily</text>
 <g data-date="2025-11-30" data-count="0">
 <title>2025-11-30: 0 contributions</title>
@@ -2183,6 +2183,12 @@
 <path d="M1038.2,334.4 L1028.0,338.7 L1028.0,340.7 L1038.2,336.4 Z" fill="#171226"/>
 <path d="M1028.0,330.1 L1038.2,334.4 L1028.0,338.7 L1017.8,334.4 Z" fill="#423c54"/>
 </g>
+<g data-date="2026-12-01" data-count="1">
+<title>2026-12-01: 1 contribution</title>
+<path d="M1039.8,305.7 L1050.0,310.0 L1050.0,340.7 L1039.8,336.4 Z" fill="#55428f"/>
+<path d="M1060.2,305.7 L1050.0,310.0 L1050.0,340.7 L1060.2,336.4 Z" fill="#3c2e64"/>
+<path d="M1050.0,301.4 L1060.2,305.7 L1050.0,310.0 L1039.8,305.7 Z" fill="#6e5ea0"/>
+</g>
 <g data-date="2026-11-14" data-count="3">
 <title>2026-11-14: 3 contributions</title>
 <path d="M962.8,293.7 L973.0,298.0 L973.0,345.3 L962.8,341.0 Z" fill="#7355c8"/>
@@ -2200,6 +2206,12 @@
 <path d="M1006.8,339.0 L1017.0,343.3 L1017.0,345.3 L1006.8,341.0 Z" fill="#211a36"/>
 <path d="M1027.2,339.0 L1017.0,343.3 L1017.0,345.3 L1027.2,341.0 Z" fill="#171226"/>
 <path d="M1017.0,334.7 L1027.2,339.0 L1017.0,343.3 L1006.8,339.0 Z" fill="#423c54"/>
+</g>
+<g data-date="2026-12-02" data-count="0">
+<title>2026-12-02: 0 contributions</title>
+<path d="M1028.8,339.0 L1039.0,343.3 L1039.0,345.3 L1028.8,341.0 Z" fill="#211a36"/>
+<path d="M1049.2,339.0 L1039.0,343.3 L1039.0,345.3 L1049.2,341.0 Z" fill="#171226"/>
+<path d="M1039.0,334.7 L1049.2,339.0 L1039.0,343.3 L1028.8,339.0 Z" fill="#423c54"/>
 </g>
 <g data-date="2026-11-21" data-count="0">
 <title>2026-11-21: 0 contributions</title>
